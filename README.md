@@ -1,3 +1,6 @@
+[![English](https://img.shields.io/badge/lang-English-blue)](README.md)
+[![Français](https://img.shields.io/badge/lang-Fran%C3%A7ais-lightgrey)](README.fr.md)
+
 # Puissance4-L1ST
 
 Connect Four in Python with a Pygame interface: play against a bot or over the network.
@@ -5,10 +8,10 @@ The game, the interface, the network code and five generations of AI are written
 
 ## Features
 
-- **Solo mode** against a bot with four difficulty levels (search depth 2, 4, 6 and 12)
-- **Online multiplayer** over TCP sockets: one player hosts, the other joins with an IP and a port
-- **Options menu** with a music volume slider
-- **Bot-vs-bot tournaments** (`tournoi.py`): plays many games in parallel processes and counts wins and draws
+- Solo mode against a bot with four difficulty levels (search depth 2, 4, 6 and 12)
+- Online multiplayer over TCP sockets: one player hosts, the other joins with an IP and a port
+- Options menu with a music volume slider
+- Bot-vs-bot tournaments (`tournoi.py`): plays many games in parallel processes and counts wins and draws
 
 ## The bots
 
